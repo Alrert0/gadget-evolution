@@ -132,6 +132,7 @@ ul, ol { margin: 0; padding: 0; }
 .section-head .h-section { margin-bottom: 1rem; }
 
 /* --------------------------- сцена с экспонатом --------------------------- */
+.hero__stage, .timeline__stage { overflow-x: clip; }
 .stage { position: relative; isolation: isolate; width: 100%; max-width: 520px; margin-inline: auto; transition: --era .7s ease; }
 .stage__light {
   position: absolute; z-index: -1; left: -25%; right: -25%; top: -6%; bottom: 8%;
