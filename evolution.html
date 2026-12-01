@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Эволюция — Gadget Evolution</title>
+<meta name="description" content="Сравнение старых телефонов и современных смартфонов в таблице и в одном масштабе.">
+<meta name="theme-color" content="#111418">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111418'/%3E%3Crect x='10' y='5' width='12' height='22' rx='3' fill='none' stroke='%23c9a468' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/devices.js" defer></script>
+<script src="js/app.js" defer></script>
+</head>
+<body data-page="evolution">
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Gadget Evolution — на главную">Gadget Evolution <small>музей одного предмета</small></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Меню</button>
+    <nav class="nav" id="nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="history.html">История</a><a href="evolution.html" aria-current="page">Эволюция</a><a href="impact.html">Влияние на жизнь</a><a href="quiz.html">Интерактив</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="wrap page-head">
+  <h1 class="h-section">Эволюция</h1>
+  <p class="lede">Старые телефоны и современные смартфоны рядом: в таблице, в натуральную величину и в цифрах.</p>
+</div>
+
+<section class="section section--tight" aria-labelledby="t1">
+  <div class="wrap">
+    <div class="section-head"><h2 class="h-section" id="t1">Было и стало</h2></div>
+    <div class="table-wrap">
+      <table class="cmp">
+        <caption>Таблица 1. Сравнение старых телефонов и современных смартфонов</caption>
+        <thead><tr><th scope="col">Характеристика</th><th scope="col">Старые телефоны</th><th scope="col">Современные смартфоны</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Основная функция</th><td>Звонки</td><td>Связь, интернет, работа, учёба, оплата</td></tr>
+          <tr><th scope="row">Размер</th><td>Крупный: от 11 до 33 см</td><td>Компактный: около 15 см, толщина меньше 1 см</td></tr>
+          <tr><th scope="row">Вес</th><td>От 130 до 800 граммов</td><td>170–230 граммов</td></tr>
+          <tr><th scope="row">Экран</th><td>Строка цифр или маленький монохромный экран</td><td>Цветной OLED, частота обновления до 120 Гц</td></tr>
+          <tr><th scope="row">Камера</th><td>Отсутствовала</td><td>Несколько камер, видео в высоком разрешении</td></tr>
+          <tr><th scope="row">Интернет</th><td>Отсутствовал</td><td>Высокоскоростной: 4G, 5G, Wi-Fi</td></tr>
+          <tr><th scope="row">Приложения</th><td>Отсутствовали, кроме нескольких встроенных программ и игр</td><td>Миллионы приложений в магазинах</td></tr>
+          <tr><th scope="row">Работа без зарядки</th><td>От получаса разговора (DynaTAC) до нескольких дней работы (кнопочные телефоны)</td><td>Около суток при активном использовании</td></tr>
+          <tr><th scope="row">Управление</th><td>Диск или кнопки</td><td>Касания, голос, жесты, отпечаток пальца и лицо</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="t2">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="h-section" id="t2">В одном масштабе</h2>
+      <p class="muted">Выберите устройства, которые хотите сравнить. Линии сетки проходят через каждые 5 сантиметров.</p>
+    </div>
+    <fieldset class="chips" id="chips"><legend>Устройства на сцене</legend></fieldset>
+    <div class="table-wrap"><div class="scale__stage" id="chart"></div></div>
+
+    <div class="table-wrap">
+      <table class="data-table">
+        <caption class="sr-only">Таблица 2. Размеры, вес и возможности выбранных устройств</caption>
+        <thead><tr><th scope="col">Устройство</th><th scope="col">Год</th><th scope="col">Размер, мм</th><th scope="col">Вес</th><th scope="col">Что умело</th></tr></thead>
+        <tbody id="data-body"></tbody>
+      </table>
+    </div>
+
+    <div class="insight">
+      <p class="h-sub">Телефоны перестали худеть</p>
+      <p>С 1983 по 2007 год телефон похудел с 790 до 135 граммов. Современный смартфон весит около 171 грамма, то есть немного больше первого iPhone. Вес теперь тратится на большой экран, ёмкую батарею и несколько камер: телефоны не стали легче, они стали умнее.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Gadget Evolution — учебный проект по дисциплине «Информационно-коммуникационные технологии»</p>
+    <p>КазНПУ имени Абая, 2026 · <a href="quiz.html#sources">Источники</a></p>
+  </div>
+</footer>
+<noscript><p class="noscript">Для работы интерактивных элементов включите JavaScript в браузере.</p></noscript>
+</body>
+</html>

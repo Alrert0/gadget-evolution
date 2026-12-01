@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Влияние на жизнь — Gadget Evolution</title>
+<meta name="description" content="Как смартфон изменил общение, образование, работу, развлечения и получение информации.">
+<meta name="theme-color" content="#111418">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111418'/%3E%3Crect x='10' y='5' width='12' height='22' rx='3' fill='none' stroke='%23c9a468' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/devices.js" defer></script>
+<script src="js/app.js" defer></script>
+</head>
+<body data-page="impact">
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Gadget Evolution — на главную">Gadget Evolution <small>музей одного предмета</small></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Меню</button>
+    <nav class="nav" id="nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="history.html">История</a><a href="evolution.html">Эволюция</a><a href="impact.html" aria-current="page">Влияние на жизнь</a><a href="quiz.html">Интерактив</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="wrap page-head">
+  <h1 class="h-section">Влияние на жизнь</h1>
+  <p class="lede">Смартфон не просто заменил телефон. Он изменил то, как мы общаемся, учимся, работаем, отдыхаем и ищем ответы.</p>
+  <div class="big-stat">
+    <div class="big-stat__fig">54%</div>
+    <p>населения Земли владеют смартфоном — около 4,3 миллиарда человек (данные отчёта GSMA 2023 года).</p>
+  </div>
+</div>
+
+<section class="section" aria-labelledby="a-h">
+  <div class="wrap">
+    <div class="section-head"><h2 class="h-section" id="a-h">Пять сфер жизни</h2><p class="muted">Выберите сферу, чтобы сравнить «раньше» и «сейчас».</p></div>
+    <div class="areas">
+      <div class="tabs" id="tabs" role="tablist" aria-label="Сферы жизни" aria-orientation="vertical"></div>
+      <div id="panels"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="p-h">
+  <div class="wrap">
+    <div class="section-head"><h2 class="h-section" id="p-h">Что смартфон забрал из карманов</h2><p class="muted">Нажимайте на предметы: каждый из них уместился в одном устройстве.</p></div>
+    <div class="pocket">
+      <div class="pocket__items" id="pocket-items"></div>
+      <div class="pocket__panel placard">
+        <p class="placard__sub">Отдельных предметов осталось</p>
+        <div class="pocket__count" id="pocket-count" aria-live="polite">12</div>
+        <div class="pocket__bar" aria-hidden="true"><i id="pocket-bar"></i></div>
+        <p class="small" id="pocket-msg" aria-live="polite"></p>
+        <div class="pocket__actions">
+          <button type="button" class="btn" id="pocket-all">Убрать всё в смартфон</button>
+          <button type="button" class="btn btn--ghost" id="pocket-reset">Достать обратно</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Gadget Evolution — учебный проект по дисциплине «Информационно-коммуникационные технологии»</p>
+    <p>КазНПУ имени Абая, 2026 · <a href="quiz.html#sources">Источники</a></p>
+  </div>
+</footer>
+<noscript><p class="noscript">Для работы интерактивных элементов включите JavaScript в браузере.</p></noscript>
+</body>
+</html>
