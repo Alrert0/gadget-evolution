@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gadget Evolution — как технологии изменили нашу жизнь</title>
+<title>Эволюция гаджетов — как один предмет изменил повседневность</title>
 <meta name="description" content="Интерактивный музей одного предмета: путь телефона от 1876 года до современного смартфона.">
 <meta name="theme-color" content="#111418">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111418'/%3E%3Crect x='10' y='5' width='12' height='22' rx='3' fill='none' stroke='%23c9a468' stroke-width='2'/%3E%3C/svg%3E">
@@ -13,10 +13,11 @@
 <script src="js/app.js" defer></script>
 </head>
 <body data-page="home">
+<div class="bubbles" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
 <a class="skip" href="#main">Перейти к содержанию</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Gadget Evolution — на главную">Gadget Evolution <small>музей одного предмета</small></a>
+    <a class="brand" href="index.html" aria-label="Эволюция гаджетов — на главную">Эволюция гаджетов <small>музей одного предмета</small></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Меню</button>
     <nav class="nav" id="nav" aria-label="Основная навигация"><a href="index.html" aria-current="page">Главная</a><a href="history.html">История</a><a href="evolution.html">Эволюция</a><a href="impact.html">Влияние на жизнь</a><a href="quiz.html">Интерактив</a></nav>
   </div>
@@ -27,8 +28,8 @@
   <div class="wrap">
     <div class="hero__grid">
       <div>
-        <h1 class="h-display hero__title">Gadget Evolution</h1>
-        <p class="hero__tag">Как технологии изменили нашу жизнь</p>
+        <h1 class="h-display hero__title">Эволюция гаджетов</h1>
+        <p class="hero__tag">Как один предмет изменил повседневность</p>
         <p class="lede">Телефон начинался как деревянная коробка с проводом. Сегодня он помещается в карман и заменяет камеру, карту, кошелёк и ещё десяток вещей. Это музей одного предмета: пройдите его путь от 1876 года до наших дней.</p>
         <div class="hero__cta">
           <a class="btn" href="history.html">Начать путешествие</a>
@@ -68,7 +69,7 @@
     </div>
 
     <div class="dial">
-      <div>
+      <div class="dial__panel">
         <p class="dial__intro muted">Сейчас на сцене современный смартфон. Потяните ползунок влево и посмотрите, с чего всё начиналось.</p>
         <div class="dial__scale">
           <label class="sr-only" for="era-range">Эпоха</label>
@@ -128,7 +129,7 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p>Gadget Evolution — учебный проект по дисциплине «Информационно-коммуникационные технологии»</p>
+    <p>Эволюция гаджетов — учебный проект по дисциплине «Информационно-коммуникационные технологии»</p>
     <p>КазНПУ имени Абая, 2026 · <a href="quiz.html#sources">Источники</a></p>
   </div>
 </footer>

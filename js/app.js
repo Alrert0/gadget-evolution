@@ -105,7 +105,7 @@
       if (d.kind === 'brick') {
         const ant = 80 * S;
         g += `<rect x="${r(x + w - 15)}" y="${r(y)}" width="9" height="${r(ant + 4)}" rx="4" fill="#26262a"/>`;
-        g += `<rect x="${r(x)}" y="${r(y + ant)}" width="${r(w)}" height="${r(h - ant)}" rx="7" fill="#d4cbb4" stroke="#fff" stroke-opacity=".4"/>`;
+        g += `<rect x="${r(x)}" y="${r(y + ant)}" width="${r(w)}" height="${r(h - ant)}" rx="7" fill="#d4cbb4" stroke="#8a826e" stroke-opacity=".6"/>`;
         g += `<rect x="${r(x + 8)}" y="${r(y + ant + 14)}" width="${r(w - 16)}" height="26" rx="3" fill="#141416"/>`;
         g += `<text x="${r(cx)}" y="${r(y + ant + 33)}" font-family="Geologica, sans-serif" font-size="14" font-weight="500" fill="#ff6a3d" text-anchor="middle">1983</text>`;
         g += `<rect x="${r(x + 8)}" y="${r(y + ant + 50)}" width="${r(w - 16)}" height="${r(h - ant - 62)}" rx="4" fill="#0f0f11"/>`;
@@ -146,16 +146,16 @@
       let g = '';
       for (let mm = 0; mm <= maxH; mm += 50) {
         const y = base - mm * S;
-        g += `<line x1="${left - 6}" x2="${total}" y1="${y}" y2="${y}" stroke="#ece6d8" stroke-opacity="${mm === 0 ? .9 : .08}" ${mm === 0 ? 'stroke-width="2" stroke="#c9a468" stroke-opacity="1"' : ''}/>`;
-        if (mm > 0) g += `<text x="${left - 14}" y="${y + 4}" font-family="Geologica, sans-serif" font-size="11" fill="#a2a8b3" text-anchor="end">${mm / 10} см</text>`;
+        g += `<line x1="${left - 6}" x2="${total}" y1="${y}" y2="${y}" stroke="${mm === 0 ? '#1565d8' : '#0f1b2d'}" stroke-opacity="${mm === 0 ? 1 : .09}" ${mm === 0 ? 'stroke-width="2"' : ''}/>`;
+        if (mm > 0) g += `<text x="${left - 14}" y="${y + 4}" font-family="Geologica, sans-serif" font-size="11" fill="#44566e" text-anchor="end">${mm / 10} см</text>`;
       }
       let x = left;
       slots.forEach(({ d, sw }) => {
         const cx = x + sw / 2;
         g += silhouette(d, cx, base);
-        g += `<text x="${cx}" y="${base + 26}" font-family="Geologica, sans-serif" font-size="14" font-weight="500" fill="#ece6d8" text-anchor="middle">${d.short}</text>`;
-        g += `<text x="${cx}" y="${base + 46}" font-family="Geologica, sans-serif" font-size="12" fill="#a2a8b3" text-anchor="middle">${fmt(d.h)} × ${fmt(d.w)} мм</text>`;
-        g += `<text x="${cx}" y="${base + 64}" font-family="Geologica, sans-serif" font-size="12" fill="#a2a8b3" text-anchor="middle">${d.g} г</text>`;
+        g += `<text x="${cx}" y="${base + 26}" font-family="Geologica, sans-serif" font-size="14" font-weight="500" fill="#0f1b2d" text-anchor="middle">${d.short}</text>`;
+        g += `<text x="${cx}" y="${base + 46}" font-family="Geologica, sans-serif" font-size="12" fill="#44566e" text-anchor="middle">${fmt(d.h)} × ${fmt(d.w)} мм</text>`;
+        g += `<text x="${cx}" y="${base + 64}" font-family="Geologica, sans-serif" font-size="12" fill="#44566e" text-anchor="middle">${d.g} г</text>`;
         x += sw + gap;
       });
       if (!picked.length) {

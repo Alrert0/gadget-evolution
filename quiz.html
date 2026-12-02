@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Интерактив — Gadget Evolution</title>
+<title>Интерактив — Эволюция гаджетов</title>
 <meta name="description" content="Тест из семи вопросов и фильм проекта.">
 <meta name="theme-color" content="#111418">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111418'/%3E%3Crect x='10' y='5' width='12' height='22' rx='3' fill='none' stroke='%23c9a468' stroke-width='2'/%3E%3C/svg%3E">
@@ -13,10 +13,11 @@
 <script src="js/app.js" defer></script>
 </head>
 <body data-page="quiz">
+<div class="bubbles" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
 <a class="skip" href="#main">Перейти к содержанию</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Gadget Evolution — на главную">Gadget Evolution <small>музей одного предмета</small></a>
+    <a class="brand" href="index.html" aria-label="Эволюция гаджетов — на главную">Эволюция гаджетов <small>музей одного предмета</small></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Меню</button>
     <nav class="nav" id="nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="history.html">История</a><a href="evolution.html">Эволюция</a><a href="impact.html">Влияние на жизнь</a><a href="quiz.html" aria-current="page">Интерактив</a></nav>
   </div>
@@ -53,7 +54,7 @@
 
 <section class="about" id="sources" aria-labelledby="src-h">
   <div class="wrap">
-    <div class="about__grid">
+    <div class="about__card"><div class="about__grid">
       <div>
         <h2 id="src-h">О проекте</h2>
         <dl class="kv">
@@ -61,7 +62,7 @@
           <dt>Тема</dt><dd>Эволюция гаджетов: как один предмет изменил повседневность</dd>
           <dt>Технологии</dt><dd>HTML, CSS и JavaScript без сторонних библиотек; видео и интерактивные элементы</dd>
           <dt>Иллюстрации</dt><dd>Нарисованы для проекта в формате SVG. Чужие фотографии не используются.</dd>
-          <dt>Шрифты</dt><dd>Geologica и Literata, лицензия SIL Open Font License, встроены в сайт</dd>
+          <dt>Шрифт</dt><dd>Geologica, лицензия SIL Open Font License, встроен в сайт</dd>
         </dl>
               </div>
       <div>
@@ -84,14 +85,14 @@
           <li>Would your mobile phone be powerful enough to get you to the moon? — The Conversation. <a href="https://theconversation.com/would-your-mobile-phone-be-powerful-enough-to-get-you-to-the-moon-115933">https://theconversation.com/would-your-mobile-phone-be-powerful-enough-to-get-you-to-the-moon-115933</a></li>
         </ol>
       </div>
-    </div>
+    </div></div>
   </div>
 </section>
 
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p>Gadget Evolution — учебный проект по дисциплине «Информационно-коммуникационные технологии»</p>
+    <p>Эволюция гаджетов — учебный проект по дисциплине «Информационно-коммуникационные технологии»</p>
     <p>КазНПУ имени Абая, 2026 · <a href="quiz.html#sources">Источники</a></p>
   </div>
 </footer>
